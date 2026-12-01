@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HijauKu: Galeri Tanaman Hias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <img class="daun daun--kanan" src="img/daun-palem.svg" alt="">
+    <img class="daun daun--kiri" src="img/daun-palem.svg" alt="">
+    <img class="daun daun--bawah" src="img/daun-palem.svg" alt="">
+    <div class="embun-wadah" aria-hidden="true">
+      <span class="embun" style="--x:62%;--y:16%;--u:26px;--d:0s;--t:10s"></span>
+      <span class="embun" style="--x:86%;--y:12%;--u:16px;--d:-4.5s;--t:12s"></span>
+      <span class="embun" style="--x:78%;--y:42%;--u:20px;--d:-3s;--t:9s"></span>
+      <span class="embun" style="--x:50%;--y:64%;--u:22px;--d:-6s;--t:11s"></span>
+      <span class="embun" style="--x:72%;--y:74%;--u:18px;--d:-7.5s;--t:10s"></span>
+    </div>
+
+    <div class="site-header__isi">
+      <p class="brand">HijauKu</p>
+
+      <div class="hero">
+        <h1>Hutan kecil untuk rumahmu.</h1>
+        <p class="hero__sub">Monstera, lidah mertua, dan kaktus mini, lengkap dengan pot serta perlengkapan berkebunnya.</p>
+        <p class="hero__aksi">
+          <a class="tombol" href="#galeri">Lihat koleksi</a>
+          <a class="tombol tombol--kaca" href="#kontak">Tanya perawatan</a>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel panel--gelap" id="galeri" aria-labelledby="judul-galeri">
+      <div class="panel__isi">
+        <div class="galeri__kepala">
+          <div>
+            <h2 id="judul-galeri">Koleksi tanaman</h2>
+          </div>
+          <div class="toolbar">
+            <button type="button" id="btn-muat">Muat ulang</button>
+            <button type="button" id="btn-kosong">Uji data kosong</button>
+            <button type="button" id="btn-error">Uji error 404</button>
+          </div>
+        </div>
+
+        <p id="status-galeri" class="status" role="status" aria-live="polite">Menunggu data…</p>
+
+        <div id="grid-produk" class="grid"></div>
+        <p id="nama-terpilih" class="pilihan" role="status" aria-live="polite">Klik gambar untuk melihat nama tanaman atau perlengkapannya.</p>
+      </div>
+    </section>
+
+    <section class="panel panel--terang" id="kontak" aria-labelledby="judul-kontak">
+      <div class="panel__isi panel__isi--dua">
+        <div class="kontak__intro">
+          <h2 id="judul-kontak">Tanya HijauKu</h2>
+          <p class="hint">Daun mulai menguning, bingung memilih pot, atau mau pesan lebih banyak? Tulis di sini.</p>
+          <img class="kontak__bunga" src="img/kembang-sepatu.svg" alt="">
+        </div>
+
+        <form id="form-kontak" novalidate>
+          <div class="field">
+            <label for="nama">Nama lengkap</label>
+            <input type="text" id="nama" name="nama" autocomplete="name" placeholder="Minimal 3 karakter">
+          </div>
+
+          <div class="field">
+            <label for="kategori">Kategori pesan</label>
+            <select id="kategori" name="kategori">
+              <option value="">— Pilih kategori —</option>
+              <option value="perawatan tanaman">Tanya perawatan tanaman</option>
+              <option value="pemesanan">Pemesanan</option>
+              <option value="kerja sama">Kerja sama</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="4" placeholder="Minimal 10 karakter"></textarea>
+          </div>
+
+          <label class="check">
+            <input type="checkbox" id="setuju" name="setuju">
+            Saya menyetujui data ini dipakai untuk demonstrasi praktikum.
+          </label>
+
+          <button type="submit" class="tombol">Kirim pesan</button>
+          <p id="status-form" class="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="panel panel--buletin" aria-labelledby="judul-newsletter">
+      <div class="embun-wadah" aria-hidden="true">
+      <span class="embun" style="--x:12%;--y:22%;--u:20px;--d:-1s;--t:11s"></span>
+      <span class="embun" style="--x:55%;--y:60%;--u:16px;--d:-5s;--t:9s"></span>
+      <span class="embun" style="--x:86%;--y:28%;--u:24px;--d:-7s;--t:12s"></span>
+    </div>
+      <div class="panel__isi buletin">
+        <div>
+          <h2 id="judul-newsletter">Tips rawat tanaman</h2>
+          <p class="hint">Satu surel tiap bulan: jadwal siram, pupuk, dan tanaman yang sedang bagus dipelihara.</p>
+        </div>
+        <div>
+          <label class="check check--geser">
+            <input type="checkbox" id="langganan" role="switch">
+            Kirimi saya tips tiap bulan
+          </label>
+          <p id="status-newsletter" class="status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>HijauKu · Tugas Pemrograman Web I (INF2511), pertemuan 13 · Tahun Akademik 2026</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/form.js"></script>
+  <script type="module" src="js/newsletter.js"></script>
+  <script type="module" src="js/transisi.js"></script>
+</body>
+</html>

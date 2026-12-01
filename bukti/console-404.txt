@@ -1,0 +1,9 @@
+Cuplikan Console saat tombol "Uji error 404" diklik (Chrome + Live Server)
+
+GET http://127.0.0.1:5500/hijauku/data/tidak-ada.json 404 (Not Found)    api.js:3
+
+Status yang tampil di halaman:
+  "Gagal memuat data: HTTP 404 Not Found. Periksa koneksi lalu coba lagi."
+
+Catatan: 404 ini sengaja dipicu untuk menguji state error. Tidak ada Uncaught error.
+Screenshot: bukti/console-404.png

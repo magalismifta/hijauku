@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nama": "Monstera Deliciosa Pot 15 cm",
+    "kategori": "tanaman",
+    "harga": 85000,
+    "gambar": "img/monstera.jpg"
+  },
+  {
+    "id": 2,
+    "nama": "Lidah Mertua Variegata",
+    "kategori": "tanaman",
+    "harga": 45000,
+    "gambar": "img/lidah-mertua.jpg"
+  },
+  {
+    "id": 3,
+    "nama": "Kaktus Mini Berbunga",
+    "kategori": "tanaman",
+    "harga": 20000,
+    "gambar": "img/kaktus.jpg"
+  },
+  {
+    "id": 4,
+    "nama": "Pot Terakota 20 cm",
+    "kategori": "pot",
+    "harga": 35000,
+    "gambar": "img/pot.jpg"
+  },
+  {
+    "id": 5,
+    "nama": "Pupuk Organik 1 kg",
+    "kategori": "perlengkapan",
+    "harga": 25000,
+    "gambar": "img/pupuk.jpg"
+  },
+  {
+    "id": 6,
+    "nama": "Sekop Mini Stainless",
+    "kategori": "perlengkapan",
+    "harga": 15000,
+    "gambar": "img/sekop.jpg"
+  }
+]
